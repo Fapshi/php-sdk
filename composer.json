@@ -1,0 +1,21 @@
+{
+  "name": "fapshi/payments",
+  "description": "PHP client for Fapshi Payments API (sandbox/live)",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["fapshi", "payments", "api", "sdk"],
+  "require": {
+    "php": ">=8.0",
+    "guzzlehttp/guzzle": "^7.9|^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "Fapshi\\": "src/Fapshi/"
+    }
+  },
+  "require-dev": {
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+
